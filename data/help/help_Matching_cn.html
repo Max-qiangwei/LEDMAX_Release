@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Color Matching</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>颜色匹配</h1>
+    <p> &nbsp;&nbsp;&nbsp;&nbsp; 在根据3.3节的规范配置场地并安装LEDMax后，可以进行颜色匹配实验。打开LEDMax软件。如果需要校准，请在进行颜色匹配实验之前先进行校准。如果未进行校准或未导入LEDMax端口号和分光辐射度计端口号，软件将使用上次实验中使用的校准文件和端口号。 </p>
+
+    <div class="section">
+        <h2>1. 受试者信息录入</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 打开LEDMax软件。在进行颜色匹配实验之前，在实验界面输入受试者的信息，包括：姓名、年龄、性别（选择男性或女性）、实验视场角度（10°或2°）、使用的颜色控制方法（CIELAB或RGB，详见3.3.2节）、正常或异常色觉（选择正常（Normal）或缺陷（Deficient）），并根据需要填写备注。然后点击“立即开始（Start now）”以启动实验，并使用控制键盘控制匹配半场的颜色。 </p>
+        <p style="text-align: center;">
+            <img src="images/exp_1.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 在开始实验后，LEDMax软件右下角区域的指示灯会变绿，并且会显示当前RGB组合对应的理论峰值波长和当前进度。“1/11”表示总共有11组，目前处于第1组。下面的RGB值代表当前参考光的RGB值，最大值为4000。当观察者将RGB值调整到4000时，表示达到了色域边界。继续朝原方向调整颜色将保持颜色不变，系统会发出提示音。此时，主实验者应提醒受试者当前颜色已达到色域边界。在实验过程中，主实验者应将LEDMax控制窗口置于最前，并避免在计算机上执行其他任务。 </p>
+        <p style="text-align: center;">
+            <img src="images/exp_2.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 若需要中断实验，可以按下取消键，取消后受试者本次匹配数据将全部不保存。 </p>
+    </div>
+
+    <div class="section">
+        <h2>2. 颜色调节方法</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 当操作员完成被试信息的录入后，应当引导受试者完成颜色匹配。此处提供了两种颜色控制方法来完成颜色匹配，一种是Lab控制法，该方法操作难度低，但仅适用于色觉正常观察者；另一种方法是RGB控制法，该方法操作难度相较Lab控制法略高，但同时适用于色觉正常和异常观察者。两种方法均需由主试操作员对受试者进行培训，随后进行实验。 </p>
+
+        <h2>Lab控制法</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Lab颜色空间是CIE推荐使用的均匀颜色空间，即在该颜色空间中同样的距离在观察者眼中有近似均匀的色彩差异。LEDMax提供了在Lab空间进行的匹配程序，对于具有正常色觉的一般观察者，该程序比简单调节三个匹配光的强度更直观、更容易使用。在CIELAB空间中，观察者可以通过改变L（亮度）、a（红-绿）和b（黄-蓝）来与参考白色匹配。这三个维度是人类色觉现象学的基础，对应于Hering的对立色理论。Lab方法比简单改变光源强度更直观的原因可以通过考虑一个例子来解释。例如，待匹配的混合半场的红色不够：在RGB方法中，可以增加R光源的强度来增加红度，但这会同时增加亮度；也可以减小G光源的强度来增加红度，但这会减小亮度。因此，为了增加红度而不增加亮度，观察者必须以相反的方向调节R和G光源的强度。相比之下，在Lab方法中，颜色和亮度可以近似独立地调节，这更加直观。Lab方法基于观察者接近基于CIE标准观察者的CIELAB假设。这种假设可能会对非标准观察者的匹配结果产生一些偏差，因此对于有色觉缺陷的观察者可能不适用。 </p>
+        <p style="text-align: center;">
+            <img src="images/lab.png" style="width: 200px; height: auto;" alt="lab color space">
+            <img src="images/lab_key_cn.png" style="width: 200px; height: auto;" alt="lab_key_en">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 使用Lab控制法控制LEDMax进行颜色匹配时，键盘操控方式如图所示，键盘右侧三个旋钮控制系统Lab值，顺时针旋转L亮度增加，逆时针亮度减少，顺时针旋转a变红，逆时针旋转变绿，顺时针旋转b变黄，逆时针旋转变蓝，如需调整紫色应同时增加红蓝，橙色应同时增加红黄。左侧顶部按键控制操作步长，分为粗调、中调、细调三种操作步长，中调的步长为粗调的一半，细调的步长为粗调的十分之一。按下“重置”按钮可以将当前颜色回到该原色组的起始点，按下“完成”按钮即结束当前原色组合，但进行到最后一个原色组合时，按下“完成”按钮后系统自动保存并结束匹配。 </p>
+
+        <h2>RGB控制法</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 如上文所述，LEDMax左侧半场有三个LED，观察者本质是调整三个LED的亮度实现颜色匹配。RGB控制法即提供了一种单独控制每个LED的控制方法，可以旋转R旋钮增加待匹配半场的红色（但同时亮度也会增加），分别控制三个灯珠的亮度来完成颜色匹配的过程。同时，RGB控制法中也提供了一个独立的L控制键，允许观察者直接调整整体的亮度。对于色觉异常观察者，推荐使用RGB控制法。 </p>
+        <p style="text-align: center;">
+            <img src="images/rgb_key_cn.png" style="width: 200px; height: auto;" alt="rgb_key_en">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; RGB控制法的键盘操作方式如下。三个小旋钮分别对应了RGB三基色，顺时针增加，逆时针减少。下方的大旋钮顺时针旋转增加亮度，逆时针旋转减小亮度。同样设置了三种调节步长，粗调会产生明显的颜色改变，中调的步长为粗调的一半，细调的步长为粗调的十分之一。按下“重置”按钮可以将当前颜色回到该原色组的起始点，按下“完成”按钮即结束当前原色组合，但进行到最后一个原色组合时，按下“完成”按钮后系统自动保存并结束匹配。 </p>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Measure & Calculate</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Measuring Color Matching Spectra and Calculating CMF</h1>
+
+
+    <div class="section">
+        <h2>1. Basic Operations</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; After completing the color matching experiment, go to the measurement interface (Calibration) in the menu bar to begin measuring the matching results. </p>
+        <p style="text-align: center;">
+            <img src="images/measure1.png" style="width: 200px; height: auto;" alt="measure1">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Select the spectroradiometer (JETI or CS2000) and the field of view (2 degree or 10 degree) to be measured. Click "Measure Matching Data (Calibrate matches)", select the subject to be measured, and then click "OK" to start the measurement. The spectroradiometer will then measure the spectrum of the matched light. Ensure that the spectroradiometer is positioned correctly, as described in section 3.2.2. </p>
+        <p style="text-align: center;">
+            <img src="images/measure2.png" style="width: 200px; height: auto;" alt="measure2">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The spectroradiometer will then measure the matched spectrum, and the software will display the current measurement progress. </p>
+        <p style="text-align: center;">
+            <img src="images/measure3.png" style="width: 200px; height: auto;" alt="measure3">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; After measuring the color matching spectrum, click "Measure Standard White (Calibrate white standard)", following the method described in section 3.2.2. After measuring both the matched spectrum and the standard white spectrum, click "Fit (Fit CIEPO06 Model)" to calculate the CMFs. A dialog box similar to the "Measure Matching Data" dialog will pop up. Select the subject to be calculated and click "OK". Note that multiple subjects can be selected in this dialog for batch processing. </p>
+        <p style="text-align: center;">
+            <img src="images/measure4.png" style="width: 200px; height: auto;" alt="measure4">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Next, select the field of view for the CMFs calculation. You can choose either 10 degree or 2 degree, which will calculate the seven visual physiological parameters for the corresponding single field of view, or choose to combine the calculations for 11 visual parameters. The calculation may take a few minutes. </p>
+        <p style="text-align: center;">
+            <img src="images/measure5.png" style="width: 200px; height: auto;" alt="measure5">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; After the calculation is complete, the software will indicate whether the calculation was successful or failed for each subject's data, along with the specific reason for failure. If the input data format is incorrect, the software will also provide specific error information (format errors only occur when users manually import measurement data; if the software is connected to the spectroradiometer for measurement, format errors will not occur). </p>
+        <p style="text-align: center;">
+            <img src="images/measure6.png" style="width: 200px; height: auto;" alt="measure6">
+        </p>
+
+    </div>
+
+    <div class="section">
+        <h2>2. Color Matching Function (CMFs) Results</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Click "Analyze Results (Analysis)" to open the "Load Data" dialog. Select the subject whose data you want to import, and you can view the saved CMFs. You can also use "Data Management (Manage Data)" to delete or rename data. </p>
+        <p style="text-align: center;">
+            <img src="images/measure7.png" style="width: 200px; height: auto;" alt="measure7">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; After importing the pre-calculated CMFs, the software will display the seven color matching parameters and the CIE2006 standard parameters on the left, including the L and M cone shifts, L, M, and S cone optical densities, and the optical densities of the lens and macular pigment. The color matching functions are displayed on the right. The dashed lines represent the CIE standard observer's color matching functions, and the solid lines represent the subject's color matching functions. The red, green, and blue lines represent L, M, and S or X, Y, and Z, respectively. You can click the "2°" and "10°" buttons to switch the field of view, and the parameters on the left will change accordingly. </p>
+    </div>
+
+    <div class="section">
+        <h2>3. Excel File Information</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Open the LEDMax software installation directory and navigate to the "results" folder to find the folder named after the subject. Inside, you can view the saved experimental information for that subject. </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp;  For example, for a subject named "TEST", "TEST2" and "TEST10" represent the RGB values for the 2° and 10° field matches, respectively. "spd_TEST2" and "spd_TEST10" represent the matched spectra for the 2° and 10° fields. "Data_TEST" contains the subject's basic information and CMF information.</p>
+        <p style="text-align: center;">
+            <img src="images/measure8.png" style="width: 200px; height: auto;" alt="measure8">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The "Data_TEST" file contains different sheets recording the subject's basic information, CMF parameters, and the XYZ and LMS color matching functions for the 2° and 10° fields. Data obtained using different angles are also saved in separate sheets, as shown in the figure. The notation "u2" or "u10" in parentheses indicates results calculated using only the 2° or 10° angle, while "u2&10" indicates results calculated using both angles. </p>
+    </div>
+
+</body>
+</html>

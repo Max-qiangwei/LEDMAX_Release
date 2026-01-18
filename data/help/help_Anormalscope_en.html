@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Anormalscope</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Anormalscope</h1>
+
+
+    <div class="section">
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Click the "Advanced" button in the menu bar, and the right side of the page will display the anormalscope experiment interface, as shown below. </p>
+        <p style="text-align: center;">
+            <img src="images/anormalscope1.png" style="width: 200px; height: auto;" alt="anormalscope1">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The calibration file will automatically synchronize with the calibration file selected in the "Pre-calibration" section. If you need to modify it, return to the "Pre-calibration" page to make changes. Additionally, ensure that the correct index file is selected to ensure the correct LEDs are activated. After confirming the calibration file, enter the subject's name and click "Start Now". The indicator light will turn green, and the experiment will begin. The current experiment count, yellow light brightness, and red-green index will be displayed in real-time, as shown below. </p>
+        <p style="text-align: center;">
+            <img src="images/anormalscope2.png" style="width: 200px; height: auto;" alt="anormalscope2">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The final results will be saved as "input_name.xlsx" in the "anomalscope_result" folder. Ensure that the input name is unique; if a duplicate name is detected, the experiment will not start. </p>
+        <p style="text-align: center;">
+            <img src="images/anormalscope3_en.png" style="width: 200px; height: auto;" alt="anormalscope3_en">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The anormalscope's keyboard controls are shown above. The two small knobs correspond to yellow light intensity and the red-green index. The top-left knob increases yellow light brightness when turned clockwise and decreases it when turned counterclockwise. The bottom knob increases the red-green index (redness) when turned clockwise and decreases it (greenness) when turned counterclockwise. The yellow light brightness ranges from 0 to 200, and the red-green index ranges from 0 to 73 (0 corresponds to the greenest, 73 to the reddest). The anormalscope has two adjustment step sizes (only for yellow light intensity): coarse adjustment with a step size of 10 and fine adjustment with a step size of 2. The red-green index adjustment step size is fixed at 1. If the subject cannot achieve a match, they can press the "Skip" button to end the current match. If the subject completes the match, they can press the "Next" button to end the current match. </p>
+
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The anormalscope experiment procedure should be as follows: the experimenter adjusts the red-green index, and the subject adjusts the yellow light intensity to achieve a match. After the subject completes the match, the experimenter adjusts the red-green index again as needed, and the subject performs another match. This cycle continues until the experiment is complete, and the experimenter presses the "E" key on the keyboard to end the experiment and save the data. </p>
+    </div>
+
+</body>
+</html>

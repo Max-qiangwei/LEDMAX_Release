@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Color Matching</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Color Matching</h1>
+    <p> &nbsp;&nbsp;&nbsp;&nbsp; After configuring the setup and installing the LEDMax according to the specifications in section 3.3, you can perform color matching experiments. Open the LEDMax software. If calibration is needed, perform calibration before starting the color matching experiment. If calibration is not performed or the LEDMax and spectroradiometer port numbers are not imported, the software will use the calibration file and port numbers from the last experiment. </p>
+
+    <div class="section">
+        <h2>1. Subject Information Entry</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Open the LEDMax software. Before starting the color matching experiment, enter the subject's information in the experiment interface, including: name, age, gender (select male or female), experimental field of view (10 degree or 2 degree), color control method used (CIELAB or RGB, see section 3.3.2), normal or abnormal color vision (select Normal or Deficient), and fill in any remarks as needed. Then click "Start Now" to begin the experiment and use the control keyboard to adjust the color of the matching field. </p>
+        <p style="text-align: center;">
+            <img src="images/exp_1.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; After starting the experiment, the indicator light in the lower right corner of the LEDMax software will turn green, and the theoretical peak wavelength of the current RGB combination and the current progress will be displayed. "1/11" indicates that there are 11 groups in total, and the current group is the first. The RGB values below represent the current reference light's RGB values, with a maximum value of 4000. When the observer adjusts the RGB values to 4000, it indicates that the color gamut boundary has been reached. Continuing to adjust the color in the same direction will keep the color unchanged, and the system will emit a prompt sound. At this point, the experimenter should remind the subject that the color has reached the boundary. During the experiment, the experimenter should keep the LEDMax control window in the foreground and avoid performing other tasks on the computer. </p>
+        <p style="text-align: center;">
+            <img src="images/exp_2.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; If the experiment needs to be interrupted, press the cancel key. After canceling, the subject's matching data for this session will not be saved. </p>
+    </div>
+
+    <div class="section">
+        <h2>2. Color Adjustment Methods</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; After the operator completes the subject information entry, they should guide the subject through the color matching process. Two color control methods are provided for color matching: the Lab control method, which is easier to operate but only suitable for observers with normal color vision; and the RGB control method, which is slightly more complex but suitable for both normal and color-deficient observers. Both methods require the experimenter to train the subject before starting the experiment. </p>
+
+        <h2>Lab Control Method</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The Lab color space is a uniform color space recommended by the CIE, where the same distance corresponds to approximately uniform color differences in the observer's perception. The LEDMax provides a matching procedure in the Lab space, which is more intuitive and easier to use for observers with normal color vision than simply adjusting the intensity of three matching lights. In the CIELAB space, observers can match the reference white by adjusting L (lightness), a (red-green), and b (yellow-blue). These three dimensions are fundamental to human color vision phenomenology, corresponding to Hering's opponent color theory. The Lab method is more intuitive than simply changing light intensity because, for example, if the mixed field lacks red, in the RGB method, increasing the R light's intensity would increase redness but also brightness, while decreasing the G light's intensity would increase redness but decrease brightness. Therefore, to increase redness without increasing brightness, the observer must adjust the R and G light intensities in opposite directions. In contrast, the Lab method allows for approximately independent adjustment of color and brightness, making it more intuitive. The Lab method assumes that the observer is close to the CIE standard observer's CIELAB, which may introduce some bias for non-standard observers, making it potentially unsuitable for color-deficient observers. </p>
+        <p style="text-align: center;">
+            <img src="images/lab.png" style="width: 200px; height: auto;" alt="lab color space">
+            <img src="images/lab_key_en.png" style="width: 200px; height: auto;" alt="lab_key_en">
+        </p>
+
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; When using the Lab control method to control the LEDMax for color matching, the keyboard controls the Lab values as shown in the figure. The three knobs on the right side of the keyboard control the system's Lab values: turning the L knob clockwise increases brightness, counterclockwise decreases brightness; turning the a knob clockwise increases redness, counterclockwise increases greenness; turning the b knob clockwise increases yellowness, counterclockwise increases blueness. To adjust purple, increase both red and blue; to adjust orange, increase both red and yellow. The top-left button controls the step size, with three options: coarse, medium, and fine adjustment. The medium step size is half of the coarse step size, and the fine step size is one-tenth of the coarse step size. Pressing the "Reset" button returns the current color to the starting point of the primary group. Pressing the "Finish" button ends the current primary group, but when the last primary group is reached, pressing "Finish" automatically saves and ends the matching. </p>
+
+        <h2>RGB Control Method</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; As mentioned earlier, the left field of the LEDMax has three LEDs, and the observer essentially adjusts the brightness of these three LEDs to achieve color matching. The RGB control method provides a way to individually control each LED's brightness, allowing the observer to adjust the red, green, and blue lights separately to complete the color matching process. Additionally, the RGB control method includes an independent L control key, allowing the observer to directly adjust the overall brightness. For color-deficient observers, the RGB control method is recommended. </p>
+        <p style="text-align: center;">
+            <img src="images/rgb_key_en.png" style="width: 200px; height: auto;" alt="rgb_key_en">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The RGB control method's keyboard operation is as follows. The three small knobs correspond to the RGB primary colors, with clockwise rotation increasing and counterclockwise rotation decreasing the intensity. The large knob below adjusts brightness, with clockwise rotation increasing and counterclockwise rotation decreasing brightness. Three adjustment step sizes are also provided: coarse adjustment produces noticeable color changes, medium adjustment is half the step size of coarse adjustment, and fine adjustment is one-tenth the step size of coarse adjustment. Pressing the "Reset" button returns the current color to the starting point of the primary group. Pressing the "Finish" button ends the current primary group, but when the last primary group is reached, pressing "Finish" automatically saves and ends the matching. </p>
+    </div>
+
+
+</body>
+</html>

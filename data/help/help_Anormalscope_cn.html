@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Anormalscope</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>色盲镜</h1>
+
+    <div class="section">
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 点击菜单栏更多功能（ ”Advanced”）按钮，页面右侧部分是色盲镜的实验页面，如下图所示。 </p>
+        <p style="text-align: center;">
+            <img src="images/anormalscope1.png" style="width: 200px; height: auto;" alt="anormalscope1">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 校准文件会自动与预校准（”Pre-calibration”）部分选择的校准文件同步，如需修改，需要回到预校准（”Pre-calibration”）页面进行更换。同时，需要更换正确的索引文件（Index file），以保证正确的灯珠被点亮。在确定好校准文件无误后，输入被试者的姓名，点击现在开始（”Start now”）按钮，随着指示灯变绿，实验开始，当前实验的次数、黄光亮度以及红绿指数都会实时显示，如下图。 </p>
+        <p style="text-align: center;">
+            <img src="images/anormalscope2.png" style="width: 200px; height: auto;" alt="anormalscope2">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The final results will be saved as "input_name.xlsx" in the "anomalscope_result" folder. Ensure that the input name is unique; if a duplicate name is detected, the experiment will not start. </p>
+        <p style="text-align: center;">
+            <img src="images/anormalscope3_en.png" style="width: 200px; height: auto;" alt="anormalscope3_en">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 色盲镜的键盘操控形式如上图，两个小旋钮分别对应了黄光强度以及红绿指数。左上方的旋钮顺时针旋转黄光亮度增加，逆时针旋转黄光亮度减小。下方的旋钮顺时针旋转红绿指数增大，即颜色变红；逆时针旋转红绿指数减少，即颜色偏绿。黄光亮度的范围在0-200之间，红绿指数的范围在0-73之间，0对应最绿，73对应最红）。色盲镜设置了两种调节步长（仅针对黄光强度），粗调的步长为10，细调对应2，红绿指数调整的步长固定在1。若被试认为始终无法匹配，则可以按下“跳过”按钮结束当次匹配。若被试认为匹配完成，则可以按下“下一个”按钮结束当次匹配。 </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 色盲镜实验的操作流程应该是主试调整好红绿指数，让被试调整黄光强度进行匹配；在被试完成当次匹配后，主试根据需求再次调整红绿指数，让被试进行匹配，如此循环直至试验结束，主试按下键盘上的“E”键结束当次试验并保存数据。 </p>
+    </div>
+
+</body>
+</html>

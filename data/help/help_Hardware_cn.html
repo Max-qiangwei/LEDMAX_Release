@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Hardware</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <h1>LEDMax 硬件</h1>
+
+    <div class="section">
+        <h2>1. LEDMax 硬件结构</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; LEDMax系统由控制电路面板和两个LED立方体照明器组成。每个照明器包含18个LED，中心波长范围为400至700nm。两个LED立方体单元发出的光各自照亮观察室中的白色反射表面，然后均匀地填充两个并排的半圆形孔径之一。下图显示了系统的示意图，显示了两个并排的匹配视场。</p>
+        <p style="text-align: center;">
+            <img src="images/LEDMax_structure.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 当前LEDMax系统默认使用了其中13个LED用于颜色匹配和CMFs的计算，后续软件将提供高级功能供用户自定义使用LED，这13个LED的光谱如下图。</p>
+        <p style="text-align: center;">
+            <img src="images/LED_SPD.png" style="width: 80px; height: auto;" alt="LED_SPD">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 由这13个LED组合成11个原色组合，每个原色组合使用3个LED，分别发出红绿蓝（即RGB）三种颜色的光，受试者调整三种颜色的光的强度和比例完成颜色匹配，再使用分光辐射度计测量匹配光和参考光的光谱能量分布（SPD），LEDMax系统可据此计算出该受试者的颜色匹配函数。在11个基元的匹配中，参考光SPD保持不变。下图显示了在CIE 1976 u’v’色度图上绘制的11组基元，每个原色三角形代表了该组基元能够现实的颜色范围，中间的星号“*”代表了右侧参考半场的色坐标。</p>
+        <p style="text-align: center;">
+            <img src="images/1976uv_cn.png" style="width: 200px; height: auto;" alt="uv">
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>2. LEDMax 系统稳定性</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; LEDMax系统经过了多项测试，证明了该系统的稳定性与可靠性，下表显示了六个月内对13个LED通道的亮度检测和左右两个LED照明器的差异。</p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 使用Konica-Minolta CS2000分光辐射计测量LED的光谱功率分布(SPD)。通过计算测量组之间的均方根百分比误差(RMSE%)值来估计重复性。首先计算LED发光五次的SPD数据，并以平均SPD为标准，将该平均值的峰值归一化为1，并计算五次测量数据与该平均值相比的RMSE%值作为重复性的参考。系统在六个月内的长期重复性，左立方体为0.52RMSE%，右立方体为0.73RMSE%，表明具有良好的长期重复性。24小时内的短期重复性为0.40RMSE%（左）和0.42RMSE%（右）。此外，还使用RMSE百分比误差来衡量左右立方体之间的一致性，平均值为2.21%。测试结果表明，该装置稳定可靠，左右立方体一致性良好。但由于温度变化，LED老化等因素，LEDMax系统可能会随时间变化，因此需要对LEDMax系统进行校准，以获得精准的操控。</p>
+        <p style="text-align: center;">
+            <img src="images/table.png" style="width: 200px; height: auto;" alt="uv">
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>3. LEDMax系统安装</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 安装LEDMax时需要通过HDMI线将LEDMax与电脑连接，将控制键盘和电脑连接，并将系统置于暗室中。</p>
+
+        <h3>3.1 LEDMax运行环境</h3>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 颜色匹配应该在暗室中进行，环境中应该除去LEDMax外无其他光源，暗室照度应该在0.03lx以下。受试者进行颜色匹配的LEDMax和主试操作的电脑应该由隔板隔开，确保电脑屏幕的光不会影响到受试者进行颜色匹配。（下图为早期版本LEDMax，新型LEDMax所需环境与其相同）</p>
+        <p style="text-align: center;">
+            <img src="images/environment.png" style="width: 200px; height: auto;" alt="uv">
+        </p>
+
+        <h3>3.2 视场角的切换</h3>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; LEDMax系统提供5种视场角，分别为10°、8°、6°、4°和2°视场，由于黄斑和锥体细胞色素的光密度同视场角有关，因此不同视场角下的颜色匹配函数会有所不同。视场光阑的安装采用磁吸的方式，只需取下光阑，安装对应视场的光阑，即可完成视场角的切换。</p>
+        <p style="text-align: center;">
+            <img src="images/fov.png" style="width: 200px; height: auto;" alt="uv">
+        </p>
+
+        <h3>3.3 LEDMax系统的启动</h3>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 连接好电脑与控制键盘，打开LEDMax背后电源开关，即开启了LEDMax硬件，再插上dongle，打开LEDMax软件后即可开始仪器校准与颜色匹配实验。 </p>
+
+    </div>
+</body>
+</html>

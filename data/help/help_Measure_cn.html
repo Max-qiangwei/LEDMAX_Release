@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Measure & Calculate</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>测量颜色匹配光谱和计算颜色匹配函数</h1>
+
+
+    <div class="section">
+        <h2>1. 基本操作</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 完成颜色匹配实验后，在菜单栏进入测量界面(Calibration)，开始对匹配结果进行测量。</p>
+        <p style="text-align: center;">
+            <img src="images/measure1.png" style="width: 200px; height: auto;" alt="measure1">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 选择使用的分光辐射度计（JETI或CS2000）和要测量的视场角度（2°或10°）。点击“测量匹配数据（Calibrate matches）”，选择要测量的受试者，然后点击“确定”以开始测量。这时，分光辐射度计将测量匹配光的光谱。确保分光辐射度计的位置正确，如3.2.2节所述。 </p>
+        <p style="text-align: center;">
+            <img src="images/measure2.png" style="width: 200px; height: auto;" alt="measure2">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 之后，分光辐射度计将测量匹配的光谱，软件会显示当前的测量进度。</p>
+        <p style="text-align: center;">
+            <img src="images/measure3.png" style="width: 200px; height: auto;" alt="measure3">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 颜色匹配光谱的测量完成后，还要点击“测量标准白(Calibrate white standard)”，测量的方式也如3.2.2节岁所示。在完成匹配光谱和标准白光谱测量后，点击“拟合（Fit CIEPO06 Model）”以计算CMFs。在此会弹出与“测量匹配数据”相同的对话框。选择要计算的受试者，然后点击“确定（OK）”。注意，在此弹窗可以多选，以方便批量处理受试者数据。 </p>
+        <p style="text-align: center;">
+            <img src="images/measure4.png" style="width: 200px; height: auto;" alt="measure4">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 接着，选择要计算的CMFs视场角度，可以单独选择10°或 2°，这将计算对应单一视场角的7个视觉生理参数，或者选择组合计算11个视觉参数。计算可能需要几分钟时间。 </p>
+        <p style="text-align: center;">
+            <img src="images/measure5.png" style="width: 200px; height: auto;" alt="measure5">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 在完成计算后，软件会提示计算成功或者失败的受试者数据，同时还会说明失败的具体原因。若输入计算的数据格式不符合，同样也会给出具体的错误（格式不符合仅会发生在用户自行导入测量光谱数据的情况下，若用本软件连接分光辐射度计进行测量，则不会出现格式不符合的情况）。 </p>
+        <p style="text-align: center;">
+            <img src="images/measure6.png" style="width: 200px; height: auto;" alt="measure6">
+        </p>
+
+    </div>
+
+    <div class="section">
+        <h2>2. 颜色匹配函数（CMFs）结果</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 点击“分析结果（Analysis）”，会弹出“加载数据（Load data）”对话框。选择需要导入的受试者，可以打开并查看已计算保存CMFs。也可以通过“数据管理（Manage Data）”来进行数据的删除或者更改名字 </p>
+        <p style="text-align: center;">
+            <img src="images/measure7.png" style="width: 200px; height: auto;" alt="measure7">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 导入预先计算的CMF后，软件会在左侧显示7个颜色匹配参数以及CIE2006的标准参数，包括L和M锥体的偏移、L、M和S锥体的光密度，以及晶状体和黄斑色素的光密度。颜色匹配函数显示在右侧。虚线表示CIE标准观察者的颜色匹配函数，实线表示受试者的颜色匹配函数。红、绿和蓝线分别代表L、M和S或X、Y和Z。您可以点击“2°”和“10°”按钮切换视场，左侧的参数将相应变化。 </p>
+    </div>
+
+    <div class="section">
+        <h2>3. Excel文件信息</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 打开LEDMax软件的安装位置，进入“results”文件夹，找到以受试者姓名命名的文件夹。在其中，您可以查看该受试者保存的实验信息。 </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 以“TEST”受试者为例，“TEST2”和“TEST10”分别代表2°和10°视场匹配的RGB值。“spd_TEST2”和“spd_TEST10”表示2°和10°视场的匹配光谱。“Data_TEST”包含受试者的基本信息和CMF信息。 </p>
+        <p style="text-align: center;">
+            <img src="images/measure8.png" style="width: 200px; height: auto;" alt="measure8">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; “Data_TEST”文件下不同sheet分别记录了受试者的基本信息、CMF参数，以及2°和10°视场的XYZ和LMS颜色匹配函数。并且使用不同的角度获得的数据，也会分别保存在不同的sheet，如图。括号中“u2”或“u10”表示只使用2度或者10度角计算的结果，而“u2&10”表示使用2度和10都一起计算的结果。 </p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Introduction</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <h1>LEDMax System Introduction</h1>
+    <p> &nbsp;&nbsp;&nbsp;&nbsp; The LEDMax device is a color matching function (CMFs) measurement system based on a multi-primary color tristimulus system, composed of high-intensity LEDs with different peak wavelengths. Through observer color matching and spectral power distribution measurements, the system uses optimization algorithms to calculate relevant visual parameters and derive CMFs. The device is reliable, with user-friendly software, offering advantages such as speed, high precision, and ease of operation.</p>
+
+    <div class="section">
+        <h2>1. Color Matching Functions (CMFs)</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Human color vision depends on the responses of three types of photoreceptors (cones), each with different spectral sensitivities. Based on their most sensitive regions in the visible spectrum, these three types are referred to as long-wavelength (L), medium-wavelength (M), and short-wavelength (S) sensitive cone types. After passing through optical media such as the lens and macula, the cone responses on the retina to external light wavelengths are represented by the LMS sensitivity functions, and the XYZ sensitivity functions derived from linear transformations of the LMS responses are known as color matching functions.</p>
+    </div>
+
+    <div class="section">
+        <h2>2. Measurement of CMFs</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The spectral sensitivity of each cone is cross-multiplied with the spectral power distribution (SPD) of light, i.e., multiplied wavelength by wavelength and then summed to obtain three values representing the L, M, and S responses of the light. Lights with different SPDs but identical color appearances (i.e., color matches) should produce the same three cone responses. However, due to various physiological factors, even among color-normal observers, cone spectral sensitivities can vary, so two lights that produce a color match for one observer may appear different to another.</p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The LEDMax system requires observers to perform color matching to calculate CMFs. Essentially, the system allows observers to find a series of white lights composed of different primary colors, all matching the same standard white light but with different spectra. A multi-parameter color vision model is then fitted to ensure that the series of matched white lights produce cone responses most similar to the standard white light. This color vision model has seven parameters, accounting for individual differences in cone spectral sensitivities due to: spectral shifts in L or M cone photopigment sensitivities; differences in L, M, and S photopigment optical densities; and differences in the optical densities of the lens and macular pigment in the eye.</p>
+    </div>
+</body>
+</html>

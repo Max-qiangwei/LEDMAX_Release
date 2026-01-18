@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Hardware</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <h1>LEDMax Hardwar</h1>
+
+    <div class="section">
+        <h2>1. LEDMax Hardware Structure</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The LEDMax system consists of a control circuit panel and two LED cube illuminators. Each illuminator contains 18 LEDs with central wavelengths ranging from 400 to 700 nm. The light from the two LED cube units illuminates white reflective surfaces in the observation chamber, uniformly filling one of two side-by-side semicircular apertures. The figure below shows a schematic of the system, displaying the two side-by-side matching fields.</p>
+        <p style="text-align: center;">
+            <img src="images/LEDMax_structure.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The current LEDMax system uses 13 of these LEDs for color matching and CMF calculations. Future software will provide advanced features for users to customize LED usage. The spectra of these 13 LEDs are shown below.</p>
+        <p style="text-align: center;">
+            <img src="images/LED_SPD.png" style="width: 80px; height: auto;" alt="LED_SPD">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; These 13 LEDs are combined into 11 primary color combinations, each using 3 LEDs to emit red, green, and blue (RGB) light. Subjects adjust the intensity and proportion of these three colors to complete color matching. The spectral power distribution (SPD) of the matched light and reference light is then measured using a spectroradiometer, and the LEDMax system calculates the subject's color matching function. The reference light SPD remains unchanged across the 11 primary matches. The figure below shows the 11 primary groups plotted on the CIE 1976 u'v' chromaticity diagram. Each primary triangle represents the color range achievable by that group, with the asterisk "*" representing the color coordinates of the reference field.</p>
+        <p style="text-align: center;">
+            <img src="images/1976uv_en.png" style="width: 200px; height: auto;" alt="uv">
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>2. LEDMax System Stability</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The LEDMax system has undergone multiple tests, demonstrating its stability and reliability. The table below shows the brightness measurements of the 13 LED channels and the differences between the left and right LED illuminators over six months.</p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The spectral power distribution (SPD) of the LEDs was measured using a Konica-Minolta CS2000 spectroradiometer. Repeatability was estimated by calculating the root mean square percentage error (RMSE%) between measurement groups. First, the SPD data of the LEDs were measured five times, and the average SPD was normalized to a peak value of 1. The RMSE% of the five measurements relative to this average was calculated as a reference for repeatability. The long-term repeatability of the system over six months was 0.52 RMSE% for the left cube and 0.73 RMSE% for the right cube, indicating good long-term repeatability. Short-term repeatability within 24 hours was 0.40 RMSE% (left) and 0.42 RMSE% (right). Additionally, RMSE% was used to measure the consistency between the left and right cubes, with an average of 2.21%. The test results show that the device is stable and reliable, with good consistency between the left and right cubes. However, due to factors such as temperature changes and LED aging, the LEDMax system may change over time, so calibration is necessary for precise control.</p>
+        <p style="text-align: center;">
+            <img src="images/table.png" style="width: 200px; height: auto;" alt="uv">
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>3. LEDMax Hardware Installation</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; To install the LEDMax system, connect the LEDMax to a computer via an HDMI cable, connect the control keyboard to the computer, and place the system in a darkroom.</p>
+
+        <h3>3.1 LEDMax Operating Environment</h3>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Color matching should be performed in a darkroom with no other light sources except the LEDMax. The illuminance in the darkroom should be below 0.03 lx. The LEDMax used by the subject for color matching and the computer operated by the experimenter should be separated by a partition to ensure that the computer screen light does not affect the subject's color matching. (The figure below shows an early version of the LEDMax; the new LEDMax requires the same environment.)</p>
+        <p style="text-align: center;">
+            <img src="images/environment.png" style="width: 200px; height: auto;" alt="uv">
+        </p>
+
+        <h3>3.2 Field of View Switching</h3>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The LEDMax system provides five fields of view: 10 degree, 8 degree, 6 degree, 4 degree, and 2 degree. Since the optical density of the macula and cone pigments is related to the field of view, the color matching functions (CMFs) will differ under different fields of view. The field stops are magnetically attached. To switch the field of view, simply remove the existing field stop and install the corresponding one for the desired field of view.</p>
+        <p style="text-align: center;">
+            <img src="images/fov.png" style="width: 200px; height: auto;" alt="uv">
+        </p>
+
+        <h3>3.3 LEDMax System Startup</h3>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; After connecting the computer and control keyboard, turn on the power switch on the back of the LEDMax to start the hardware. Then, plug in the dongle, open the LEDMax software, and begin instrument calibration and color matching experiments. </p>
+
+    </div>
+
+</body>
+</html>

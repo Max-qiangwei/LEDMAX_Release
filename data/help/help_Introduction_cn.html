@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Introduction</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <h1>LEDMax系统介绍</h1>
+    <p> &nbsp;&nbsp;&nbsp;&nbsp; LEDMax装置是基于多基色三色仪的颜色匹配函数（CMFs）测量系统，该系统由具有不同峰值波长的高强度LED组成。 通过观察者的颜色匹配和光谱功率分布测量，使用优化算法计算获得相关视觉参数，然后推导出CMFs。该装置硬件可靠，用户软件简单，具有速度快、精度高、操作方便等优点。</p>
+    <div class="section">
+        <h2>1. 颜色匹配函数 (color matching functions, CMFs)</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 人类的色觉取决于三类光感受器（视锥细胞）的响应，每种光感受器具有不同的光谱灵敏度。根据它们在可见光谱中最敏感的部分，这三类被称为长波长（L）、中波长（M）和短波长（S）敏感锥体类型。经过晶状体、黄斑等光学介质后，外界光在视网膜上的锥体响应同光波长的灵敏度函数LMS，以及对LMS响应线性转换得到的XYZ灵敏度函数被称为颜色匹配函数。</p>
+    </div>
+
+    <div class="section">
+        <h2>2. CMFs的测量</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; 每个锥体的光谱灵敏度与光的光谱能量分布（SPD）交叉相乘，即逐波长相乘然后求和得到三个值即为该光的L、M和S响应。具有不同SPD且颜色外观完全一致（即颜色相匹配）的光都应产生相同的三个锥体响应。然而，由于各种生理因素，即使在颜色正常的观察者中，视锥细胞光谱灵敏度也会有所差异，因此为一个观察者产生颜色匹配的两个光可能在另一个观察者看来是不同的。</p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; LEDMax系统要求观察者通过颜色匹配来计算颜色匹配函数CMFs。本质上，该系统使观察者找到一系列由不同原色光组成的白光，这些白光都与相同的标准白光匹配，但他们的光谱彼此互不相同，然后拟合一个多参数颜色视觉模型，使匹配的一系列白光能产生与标准白光最相似的锥体响应。这个颜色视觉模型具有七个参数，可解释由以下原因引起的锥体光谱灵敏度的个体差异：L或M锥体感光色素光谱灵敏度的光谱偏移；L、M和S感光色素光密度的差异；以及眼睛中晶状体和黄斑色素的光密度差异。 </p>
+    </div>
+</body>
+</html>

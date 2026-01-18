@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Help-Software</title>
+    <style>
+        body { font-family: Verdana, sans-serif; margin: 10px; }
+        h1 { color: #2c3e50; }
+        p { text-align: justify; margin-bottom: 10px; text-indent: 4em !important;}
+        .section { margin-bottom: 30px; }
+        img { max-width: 100%; border: 1px solid #ddd; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>LEDMax Software Operation</h1>
+
+    <div class="section">
+        <h2>1. Software Installation</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The LEDMax software supports Windows 10 and Windows 11 operating systems. To install the software, open the LEDMax software package and use a decompression tool to extract it to any location. This completes the LEDMax software installation.</p>
+        <p style="text-align: center;">
+            <img src="images/installation.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Double-click LEDMax.exe to open the LEDMax software. Once opened, you can calibrate the LEDMax system and start experiments. Please note that except for the "result" folder, all other contents are necessary for the software to run. Do not modify them arbitrarily.</p>
+    </div>
+
+    <div class="section">
+        <h2>2. Software Login</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; The LEDMax software is protected. The computer operating the software must be connected to the accompanying dongle via USB, and the correct username and password must be entered to access the software interface.</p>
+        <p style="text-align: center;">
+            <img src="images/login.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>3. LEDMax Pre-Calibration</h2>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Due to factors such as LED aging and environmental conditions like temperature and humidity, it is recommended to regularly calibrate the LEDMax system to ensure stability. The LEDMax software allows users to easily perform calibration. If calibration is not performed, the system will use the calibration file from the last experiment.</p>
+
+        <h3>3.1 Pre-Calibration Software Operation</h3>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Open the LEDMax software and click the "Calibration (Pre-calibration)" button in the menu bar to enter the calibration interface. </p>
+        <p style="text-align: center;">
+            <img src="images/precali_1.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp;Click "Load" to use existing calibration data. A dialog box will pop up to select calibration data. Click on the desired calibration file. After importing the calibration file, the software will plot the spectra of the 18 LED channels on the left based on the calibration file information. The left and right channels of the LEDMax require different calibration files. </p>
+        <p style="text-align: center;">
+            <img src="images/precali_2.png" style="width: 250px; height: auto;" alt="LEDMax_struction">
+        </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Click "Create New Calibration File (Calibrate New)" to create a new calibration file. Before creating a new calibration, connect the CS2000 or JETI1211 spectroradiometer to the computer, and in the menu bar, go to the "Set up" interface. In the "Serial Port Settings" panel, select the port numbers for the LEDMax device and the spectroradiometer. Click "Auto" to let the software search for the port numbers automatically, or click "Manual" to enter the port numbers manually. Additionally, if it's your first time using this LEDMax, you should click on "Calibrate Left/Right" and then follow the prompts in the pop-up window to select the illuminated module in order to complete the calibration. </p>
+        <p style="text-align: center;">
+            <img src="images/setup.png" style="width: 250px; height: auto;" alt="LEDMax_struction">
+        </p>
+
+        <h3>3.2  Pre-Calibration Hardware Setup</h3>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Use a Konica-Minolta CS2000 or JETI specbos 1211 to calibrate the LEDMax. During calibration, place the spectroradiometer horizontally with the lens vertically aligned with the field to be calibrated, 50 cm away from the LEDMax, and follow the environmental specifications described in section 2.3. </p>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; When calibrating the left field, align the center of the spectroradiometer's field of view with the center of the LEDMax's left field, as shown in the figure below. When calibrating the right reference field, align with the corresponding position on the right. The method for measuring the observer's matched spectra is the same as for calibration.</p>
+        <p style="text-align: center;">
+            <img src="images/side.png" style="width: 200px; height: auto;" alt="LEDMax_struction">
+        </p>
+
+    </div>
+
+</body>
+</html>
